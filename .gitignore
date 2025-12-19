@@ -1,0 +1,16 @@
+# Node
+node_modules
+npm-debug.log
+
+# Env
+.env
+
+# Docker
+mongo_data
+
+# Vite
+dist
+.vite
+
+# OS
+.DS_Store
